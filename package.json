@@ -1,0 +1,15 @@
+{
+  "name": "mdlinks-audit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Markdown relative-link checker that reports missing local targets.",
+  "author": "olfi09",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}
